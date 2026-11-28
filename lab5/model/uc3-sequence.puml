@@ -1,0 +1,33 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam backgroundColor white
+skinparam dpi 150
+actor "Читатель" as R
+boundary "Карточка" as UI
+control "Сервис прогресса" as S
+participant "Репозиторий" as Repo
+database "SQLite" as DB
+R -> UI : Сохранить страницу
+UI -> S : Установить p для книги
+alt ввод недопустим
+  S --> UI : Ошибка диапазона или формата
+  UI --> R : Исправьте значение
+else страница допустима
+  S -> Repo : Обновить позицию
+  Repo -> DB : UPDATE по идентификатору
+  alt запись подтверждена
+    DB --> Repo : Изменена одна строка
+    Repo --> S : Успех
+    S --> UI : Позиция, статус, процент
+    UI --> R : Показать новый прогресс
+  else сбой или запись отсутствует
+    DB --> Repo : Ошибка или ноль строк
+    Repo --> S : Изменение отклонено
+    S --> UI : Причина отказа
+    UI --> R : Сохранить прежнее значение на экране
+  end
+end
+@enduml

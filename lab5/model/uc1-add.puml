@@ -1,0 +1,29 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam backgroundColor white
+skinparam dpi 150
+start
+:Заполнить название, автора,\nобъём и дополнительные поля;
+if (Поля допустимы?) then (да)
+  if (ISBN уже встречался?) then (да)
+    :Предупредить о совпадении;
+    if (Добавить второй экземпляр?) then (да)
+    else (отмена)
+      :Оставить каталог без изменений;
+      stop
+    endif
+  endif
+  :Записать книгу с текущей страницей 0;
+  if (Запись подтверждена?) then (да)
+    :Показать книгу в каталоге;
+  else (нет)
+    :Сообщить об ошибке хранения;
+  endif
+else (нет)
+  :Указать поле для исправления;
+endif
+stop
+@enduml

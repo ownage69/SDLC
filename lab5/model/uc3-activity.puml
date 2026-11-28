@@ -1,0 +1,23 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam backgroundColor white
+skinparam dpi 150
+start
+:Открыть карточку и ввести страницу p;
+if (p — целое от 0 до n?) then (да)
+  :Передать изменение в репозиторий;
+  if (SQLite подтвердила запись?) then (да)
+    :Вычислить статус и процент;
+    :Обновить карточку и строку каталога;
+  else (нет)
+    :Показать ошибку хранения;
+    :Оставить прежнюю позицию;
+  endif
+else (нет)
+  :Показать допустимый диапазон;
+endif
+stop
+@enduml

@@ -1,0 +1,34 @@
+<Window x:Class="BookShelf.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="BookShelf — личная библиотека"
+        Width="900" Height="600" MinWidth="720" MinHeight="460" FontSize="15">
+  <DockPanel Margin="20">
+    <StackPanel DockPanel.Dock="Top">
+      <TextBlock Text="Личная библиотека" FontSize="26" FontWeight="SemiBold"/>
+      <WrapPanel Margin="0,12">
+        <StackPanel><Label Target="{Binding ElementName=BookTitle}">_Название</Label><TextBox x:Name="BookTitle" Width="230"/></StackPanel>
+        <StackPanel Margin="12,0"><Label Target="{Binding ElementName=Author}">_Автор</Label><TextBox x:Name="Author" Width="180"/></StackPanel>
+        <StackPanel><Label Target="{Binding ElementName=Total}">_Всего страниц</Label><TextBox x:Name="Total" Width="110"/></StackPanel>
+        <Button Margin="12,0" Padding="12,2" VerticalAlignment="Bottom" Click="Add">_Добавить</Button>
+      </WrapPanel>
+      <Label Target="{Binding ElementName=Query}">_Поиск по названию или автору</Label>
+      <TextBox x:Name="Query" Margin="0,0,0,12" TextChanged="Filter"/>
+    </StackPanel>
+    <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+      <TextBlock x:Name="Summary" FontWeight="SemiBold"/>
+      <WrapPanel Margin="0,5">
+        <Label Target="{Binding ElementName=PageNumber}">_Текущая страница</Label>
+        <TextBox x:Name="PageNumber" Width="80" VerticalContentAlignment="Center"/>
+        <Button x:Name="SaveButton" Margin="10,0" Padding="12,2" Click="Save">_Сохранить</Button>
+      </WrapPanel>
+      <TextBlock x:Name="Feedback" MinHeight="24" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+    </StackPanel>
+    <DataGrid x:Name="Grid" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False"
+              SelectionMode="Single" SelectionChanged="SelectBook" AutomationProperties.Name="Каталог книг">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Название" Binding="{Binding Title}" Width="2*"/>
+        <DataGridTextColumn Header="Автор" Binding="{Binding Author}" Width="*"/>
+        <DataGridTextColumn Header="Прогресс чтения" Binding="{Binding Progress}" Width="2*"/>
+      </DataGrid.Columns>
+    </DataGrid>
+  </DockPanel>
+</Window>

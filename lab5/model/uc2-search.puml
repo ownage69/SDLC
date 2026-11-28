@@ -1,0 +1,25 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam backgroundColor white
+skinparam dpi 150
+start
+:Открыть каталог;
+:Ввести название, автора или ISBN;
+:Выбрать фильтры и порядок сортировки;
+:Нормализовать строку поиска;
+:Запросить записи у репозитория;
+if (Запрос выполнен?) then (да)
+  if (Есть совпадения?) then (да)
+    :Показать упорядоченный список;
+    :Открыть карточку выбранной книги;
+  else (нет)
+    :Показать пустую выборку и предложить\nизменить условия поиска;
+  endif
+else (нет)
+  :Показать ошибку чтения каталога;
+endif
+stop
+@enduml
