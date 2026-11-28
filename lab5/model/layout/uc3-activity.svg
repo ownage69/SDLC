@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 501" width="812" height="501" font-family="Arial, sans-serif">
+  <title>Сохранение страницы чтения</title>
+  <rect width="812" height="501" fill="white" />
+  <circle cx="217" cy="15" r="7" fill="#243642" />
+  <polyline points="217,22 217,43" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,43 220.4,36.0 213.6,36.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="37.0" y="43.0" width="360" height="44" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="70.61" font-size="17" text-anchor="middle" fill="#15232c">Открыть карточку и ввести страницу p</text>
+  <polyline points="217,87 217,119" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,119 220.4,112.0 213.6,112.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <polygon points="38.0,149 217,119.0 396.0,149 217,179.0" fill="#eef1f5" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="153.95" font-size="15" text-anchor="middle" fill="#15232c">p — целое число от 0 до n?</text>
+  <polyline points="396,149 491,149" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="491,149 484.0,145.6 484.0,152.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="443.5" y="140.62" font-size="14" text-anchor="middle" fill="#15232c">[нет]</text>
+  <rect x="491.0" y="122.0" width="262" height="54" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="622" y="144.75" font-size="17" text-anchor="middle" fill="#15232c">Показать допустимый</text>
+  <text x="622" y="164.47" font-size="17" text-anchor="middle" fill="#15232c">диапазон страниц</text>
+  <polyline points="753,149 779,149" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="779,149 772.0,145.6 772.0,152.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="788" cy="149" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="788" cy="149" r="6.1" fill="#243642" />
+  <polyline points="217,179 217,214" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,214 220.4,207.0 213.6,207.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="230" y="201.12" font-size="14" text-anchor="start" fill="#15232c">[да]</text>
+  <rect x="36.0" y="214.0" width="362" height="44" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="241.61" font-size="17" text-anchor="middle" fill="#15232c">Передать изменение в репозиторий</text>
+  <polyline points="217,258 217,291" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,291 220.4,284.0 213.6,284.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <polygon points="35.0,320 217,291.0 399.0,320 217,349.0" fill="#eef1f5" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="324.95" font-size="15" text-anchor="middle" fill="#15232c">SQLite подтвердила запись?</text>
+  <polyline points="399,320 482,320" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="482,320 475.0,316.6 475.0,323.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="440.5" y="311.62" font-size="14" text-anchor="middle" fill="#15232c">[нет]</text>
+  <rect x="482.0" y="293.0" width="280" height="54" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="622" y="315.75" font-size="17" text-anchor="middle" fill="#15232c">Показать ошибку. Сохранить</text>
+  <text x="622" y="335.47" font-size="17" text-anchor="middle" fill="#15232c">прежнюю позицию</text>
+  <polyline points="762,320 781,320" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="781,320 774.0,316.6 774.0,323.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="790" cy="320" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="790" cy="320" r="6.1" fill="#243642" />
+  <polyline points="217,349 217,378" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,378 220.4,371.0 213.6,371.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="230" y="368.12" font-size="14" text-anchor="start" fill="#15232c">[да]</text>
+  <rect x="36.0" y="378.0" width="362" height="42" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="404.61" font-size="17" text-anchor="middle" fill="#15232c">Вычислить статус и процент</text>
+  <polyline points="217,420 217,438" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,438 220.4,431.0 213.6,431.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="32.5" y="438.0" width="369" height="34" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="217" y="460.61" font-size="17" text-anchor="middle" fill="#15232c">Обновить карточку и каталог</text>
+  <polyline points="217,472 217,478" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="217,478 220.4,471.0 213.6,471.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="217" cy="488" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="217" cy="488" r="6.1" fill="#243642" />
+</svg>

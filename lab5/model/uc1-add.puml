@@ -1,29 +1,23 @@
 @startuml
-skinparam monochrome true
-skinparam shadowing false
-skinparam defaultFontName Arial
-skinparam defaultFontSize 16
-skinparam backgroundColor white
-skinparam dpi 150
+!include bookshelf-style.iuml
 start
-:Заполнить название, автора,\nобъём и дополнительные поля;
-if (Поля допустимы?) then (да)
-  if (ISBN уже встречался?) then (да)
-    :Предупредить о совпадении;
-    if (Добавить второй экземпляр?) then (да)
-    else (отмена)
-      :Оставить каталог без изменений;
-      stop
-    endif
-  endif
-  :Записать книгу с текущей страницей 0;
-  if (Запись подтверждена?) then (да)
-    :Показать книгу в каталоге;
-  else (нет)
-    :Сообщить об ошибке хранения;
-  endif
-else (нет)
+:Ввести сведения о книге;
+if (Поля допустимы?) then ([нет])
   :Указать поле для исправления;
+  stop
 endif
+if (ISBN уже встречался?) then ([да])
+  :Предупредить о совпадении;
+  if (Добавить второй экземпляр?) then ([нет])
+    :Отменить добавление;
+    stop
+  endif
+endif
+:Записать книгу со страницей 0;
+if (Запись подтверждена?) then ([нет])
+  :Сообщить об ошибке записи;
+  stop
+endif
+:Показать книгу в каталоге;
 stop
 @enduml

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 814 609" width="814" height="609" font-family="Arial, sans-serif">
+  <title>Поиск книги в каталоге</title>
+  <rect width="814" height="609" fill="white" />
+  <circle cx="224" cy="15" r="7" fill="#243642" />
+  <polyline points="224,22 224,39" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,39 227.4,32.0 220.6,32.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="59.0" y="39.0" width="330" height="44" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="66.61" font-size="17" text-anchor="middle" fill="#15232c">Открыть каталог</text>
+  <polyline points="224,83 224,107" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,107 227.4,100.0 220.6,100.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="40.5" y="107.0" width="367" height="46" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="135.61" font-size="17" text-anchor="middle" fill="#15232c">Ввести название, автора или ISBN</text>
+  <polyline points="224,153 224,177" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,177 227.4,170.0 220.6,170.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="29.5" y="177.0" width="389" height="46" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="205.61" font-size="17" text-anchor="middle" fill="#15232c">Задать фильтры и порядок сортировки</text>
+  <polyline points="224,223 224,247" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,247 227.4,240.0 220.6,240.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="30.5" y="247.0" width="387" height="50" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="277.61" font-size="17" text-anchor="middle" fill="#15232c">Нормализовать запрос и получить записи</text>
+  <polyline points="224,297 224,323" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,323 227.4,316.0 220.6,316.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <polygon points="72.0,348 224,323.0 376.0,348 224,373.0" fill="#eef1f5" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="352.95" font-size="15" text-anchor="middle" fill="#15232c">Запрос выполнен?</text>
+  <polyline points="376,348 500,348" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="500,348 493.0,344.6 493.0,351.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="438.0" y="339.62" font-size="14" text-anchor="middle" fill="#15232c">[нет]</text>
+  <rect x="500.0" y="323.0" width="252" height="50" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="626" y="353.61" font-size="17" text-anchor="middle" fill="#15232c">Показать ошибку чтения</text>
+  <polyline points="752,348 782,348" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="782,348 775.0,344.6 775.0,351.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="791" cy="348" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="791" cy="348" r="6.1" fill="#243642" />
+  <polyline points="224,373 224,399" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,399 227.4,392.0 220.6,392.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="237" y="390.62" font-size="14" text-anchor="start" fill="#15232c">[да]</text>
+  <polygon points="78.0,424 224,399.0 370.0,424 224,449.0" fill="#eef1f5" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="428.95" font-size="15" text-anchor="middle" fill="#15232c">Есть совпадения?</text>
+  <polyline points="370,424 480,424" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="480,424 473.0,420.6 473.0,427.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="425.0" y="415.62" font-size="14" text-anchor="middle" fill="#15232c">[нет]</text>
+  <rect x="480.0" y="398.0" width="292" height="52" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="626" y="419.75" font-size="17" text-anchor="middle" fill="#15232c">Показать пустую выборку.</text>
+  <text x="626" y="439.47" font-size="17" text-anchor="middle" fill="#15232c">Предложить изменить условия</text>
+  <polyline points="772,424 786,424" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="786,424 779.0,420.6 779.0,427.4" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="795" cy="424" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="795" cy="424" r="6.1" fill="#243642" />
+  <polyline points="224,449 224,477" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,477 227.4,470.0 220.6,470.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <text x="237" y="467.62" font-size="14" text-anchor="start" fill="#15232c">[да]</text>
+  <rect x="41.5" y="477.0" width="365" height="40" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="502.61" font-size="17" text-anchor="middle" fill="#15232c">Показать упорядоченный список</text>
+  <polyline points="224,517 224,539" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,539 227.4,532.0 220.6,532.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <rect x="41.5" y="539.0" width="365" height="38" rx="8" fill="#f4f6f8" stroke="#243642" stroke-width="1.55" />
+  <text x="224" y="563.61" font-size="17" text-anchor="middle" fill="#15232c">Открыть выбранную карточку</text>
+  <polyline points="224,577 224,586" fill="none" stroke="#243642" stroke-width="1.5" stroke-linejoin="miter" />
+  <polygon points="224,586 227.4,579.0 220.6,579.0" fill="#243642" stroke="#243642" stroke-width="0.5" />
+  <circle cx="224" cy="596" r="9.3" fill="white" stroke="#243642" stroke-width="1.65" />
+  <circle cx="224" cy="596" r="6.1" fill="#243642" />
+</svg>

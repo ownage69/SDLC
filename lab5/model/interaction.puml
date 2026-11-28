@@ -1,20 +1,15 @@
 @startuml
-skinparam monochrome true
-skinparam shadowing false
-skinparam defaultFontName Arial
-skinparam defaultFontSize 16
-skinparam backgroundColor white
-skinparam dpi 150
+!include bookshelf-style.iuml
 left to right direction
-actor "Читатель" as Reader
-rectangle "BookShelf • личная библиотека" {
-  usecase "UC-01\nДобавить книгу" as U1
-  usecase "UC-02\nНайти книгу в каталоге" as U2
-  usecase "UC-03\nСохранить страницу чтения" as U3
-  usecase "UC-04\nВосстановить каталог из копии" as U4
+actor "Читатель" as R
+rectangle BookShelf {
+  usecase "UC-01\nДобавить книгу" as Add
+  usecase "UC-02\nНайти книгу в каталоге" as Find
+  usecase "UC-03\nСохранить страницу чтения" as Save
+  usecase "UC-04\nВосстановить каталог из копии" as Restore
 }
-Reader -- U1
-Reader -- U2
-Reader -- U3
-Reader -- U4
+R -- Add
+R -- Find
+R -- Save
+R -- Restore
 @enduml

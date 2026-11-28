@@ -1,24 +1,15 @@
 @startuml
-!pragma layout smetana
-skinparam monochrome true
-skinparam shadowing false
-skinparam defaultFontName Arial
-skinparam defaultFontSize 16
-skinparam backgroundColor white
-skinparam dpi 150
+!include bookshelf-style.iuml
+skinparam linetype ortho
+hide empty description
 state "Не начата" as New
 state "Читаю" as Reading
 state "Прочитана" as Done
-[*] --> New : добавление книги
-New --> Reading : [0 < p < n]
-Reading --> Done : [p = n]
-Done --> Reading : [0 < p < n]
-Reading --> New : [p = 0]
-New --> Done : [p = n]
-Done --> New : [p = 0]
-note bottom of Reading
-  p — подтверждённая страница
-  n — объём книги, n > 0
-  Событие перехода — фиксация записи.
-end note
+[*] -down-> New : добавление книги
+New -down-> Reading : [0 < p < n]
+Reading -down-> Done : [p = n]
+Reading -up-> New : [p = 0]
+Done -up-> Reading : [0 < p < n]
+New -right-> Done : [p = n]
+Done -left-> New : [p = 0]
 @enduml
