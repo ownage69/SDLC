@@ -1,6 +1,9 @@
 @startuml
 !include bookshelf-style.iuml
 skinparam linetype ortho
+skinparam ranksep 100
+skinparam nodesep 110
+skinparam minClassWidth 140
 hide empty description
 state "Не начата" as New
 state "Читаю" as Reading
@@ -8,8 +11,8 @@ state "Прочитана" as Done
 [*] -down-> New : добавление книги
 New -down-> Reading : [0 < p < n]
 Reading -down-> Done : [p = n]
-Reading -up-> New : [p = 0]
-Done -up-> Reading : [0 < p < n]
-New -right-> Done : [p = n]
-Done -left-> New : [p = 0]
+Reading --> New : [p = 0]
+Done --> Reading : [0 < p < n]
+New --> Done : [p = n]
+Done --> New : [p = 0]
 @enduml
