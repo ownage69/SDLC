@@ -1,5 +1,39 @@
 @startuml
-!include bookshelf-style.iuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam defaultFontColor black
+skinparam ArrowColor black
+skinparam ArrowFontColor black
+skinparam RoundCorner 12
+skinparam nodesep 55
+skinparam ranksep 65
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam ActivityDiamondBackgroundColor white
+skinparam ActivityDiamondBorderColor black
+skinparam ActivityStartColor black
+skinparam ActivityEndColor black
+skinparam StateBackgroundColor white
+skinparam StateBorderColor black
+skinparam StateStartColor black
+skinparam UsecaseBackgroundColor white
+skinparam UsecaseBorderColor black
+skinparam ActorBackgroundColor white
+skinparam ActorBorderColor black
+skinparam RectangleBackgroundColor white
+skinparam RectangleBorderColor black
+skinparam sequence {
+  ParticipantBackgroundColor white
+  ParticipantBorderColor black
+  LifeLineBorderColor black
+  GroupBorderColor black
+  GroupBackgroundColor white
+  MessageAlign center
+}
+
 skinparam linetype ortho
 skinparam ranksep 100
 skinparam nodesep 110
